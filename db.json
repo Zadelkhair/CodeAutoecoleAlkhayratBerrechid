@@ -614,10 +614,10 @@
           "num": 25,
           "img": "assets/new_series/1755014567095_image.png",
           "audio": "assets/new_series/1755014567096_audio.mp3",
-          "audio_explination": null,
+          "audio_explination": "",
           "answer": [
             "2",
-            "4"
+            "3"
           ]
         },
         {
